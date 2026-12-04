@@ -42,3 +42,7 @@ n = 2
 
 # List comprehension syntax
 result = [[i, j, k] for i in range(x + 1) for j in range(y + 1) for k in range(z + 1) if (i + j + k) != n]
+
+# enumerate(num) # enumerate function is used to get the index and value of the list.
+for i, value in enumerate(num):
+    print(i, value)
